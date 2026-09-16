@@ -1,0 +1,14 @@
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\bin\Debug\net8.0\MyProject.Presentation.exe
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\bin\Debug\net8.0\MyProject.Presentation.deps.json
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\bin\Debug\net8.0\MyProject.Presentation.runtimeconfig.json
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\bin\Debug\net8.0\MyProject.Presentation.dll
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\bin\Debug\net8.0\MyProject.Presentation.pdb
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\obj\Debug\net8.0\MyProject.Presentation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\obj\Debug\net8.0\MyProject.Presentation.AssemblyInfoInputs.cache
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\obj\Debug\net8.0\MyProject.Presentation.AssemblyInfo.cs
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\obj\Debug\net8.0\MyProject.Presentation.csproj.CoreCompileInputs.cache
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\obj\Debug\net8.0\MyProject.Presentation.dll
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\obj\Debug\net8.0\refint\MyProject.Presentation.dll
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\obj\Debug\net8.0\MyProject.Presentation.pdb
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\obj\Debug\net8.0\MyProject.Presentation.genruntimeconfig.cache
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Presentation\obj\Debug\net8.0\ref\MyProject.Presentation.dll

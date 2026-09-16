@@ -1,0 +1,11 @@
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\bin\Debug\net8.0\MyProject.Businesss.deps.json
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\bin\Debug\net8.0\MyProject.Businesss.dll
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\bin\Debug\net8.0\MyProject.Businesss.pdb
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\obj\Debug\net8.0\MyProject.Businesss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\obj\Debug\net8.0\MyProject.Businesss.AssemblyInfoInputs.cache
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\obj\Debug\net8.0\MyProject.Businesss.AssemblyInfo.cs
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\obj\Debug\net8.0\MyProject.Businesss.csproj.CoreCompileInputs.cache
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\obj\Debug\net8.0\MyProject.Businesss.dll
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\obj\Debug\net8.0\refint\MyProject.Businesss.dll
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\obj\Debug\net8.0\MyProject.Businesss.pdb
+C:\Users\fatimaeibad\source\repos\MyProject\MyProject.Businesss\obj\Debug\net8.0\ref\MyProject.Businesss.dll
